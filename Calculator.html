@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Calculator</title>
+
+    <!-- CSS ফাইল লিংক -->
+    <link rel="stylesheet" href="Calculator.css">
+
+    <!-- PyScript CDN (Python ব্রাউজারে চালানোর জন্য) -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+<body>
+
+    <div class="calculator">
+        <!-- রেজাল্ট দেখানোর ডিসপ্লে -->
+        <input type="text" id="display" readonly placeholder="0">
+
+        <!-- বাটনসমূহ -->
+        <div class="buttons">
+            <button class="clear" py-click="clear_display">C</button>
+            <button class="operator" py-click="append_val" value="/">/</button>
+            <button class="operator" py-click="append_val" value="*">*</button>
+            <button class="operator" py-click="append_val" value="-">-</button>
+
+            <button py-click="append_val" value="7">7</button>
+            <button py-click="append_val" value="8">8</button>
+            <button py-click="append_val" value="9">9</button>
+            <button class="operator" py-click="append_val" value="+">+</button>
+
+            <button py-click="append_val" value="4">4</button>
+            <button py-click="append_val" value="5">5</button>
+            <button py-click="append_val" value="6">6</button>
+
+            <button py-click="append_val" value="1">1</button>
+            <button py-click="append_val" value="2">2</button>
+            <button py-click="append_val" value="3">3</button>
+
+            <button py-click="append_val" value="0">0</button>
+            <button py-click="append_val" value=".">.</button>
+            <button class="equal" py-click="calculate">=</button>
+        </div>
+    </div>
+
+    <!-- Python ফাইল লিংক -->
+    <script type="py" src="Calculator.py"></script>
+
+</body>
+</html>
